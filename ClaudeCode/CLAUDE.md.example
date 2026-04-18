@@ -8,19 +8,34 @@ Claude Code resolves `@path` imports recursively when loading `CLAUDE.md`, so ea
 
 @/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/common/code-style.md
 @/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/common/patterns.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/common/security.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/common/testing.md
 
 ## Python projects — uncomment if the project uses Python
 
 <!--
 @/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/python/code-style.md
 @/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/python/patterns.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/python/security.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/python/testing.md
 -->
 
-## Web / TypeScript projects — uncomment if the project uses React/Next.js/TS
+## TypeScript / JavaScript projects — uncomment for any Node / CLI / library / frontend project
+
+<!--
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/typescript/code-style.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/typescript/patterns.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/typescript/security.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/typescript/testing.md
+-->
+
+## Web / Frontend projects — uncomment IN ADDITION to the TypeScript block above
 
 <!--
 @/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/web/code-style.md
 @/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/web/patterns.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/web/security.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/web/testing.md
 -->
 
 ## Project-specific instructions

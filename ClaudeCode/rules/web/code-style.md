@@ -1,6 +1,6 @@
 # Web Coding Style
 
-> Extends [common/code-style.md](../common/code-style.md). Deep dive: skill `frontend-patterns`.
+> Extends [common/code-style.md](../common/code-style.md) and [typescript/code-style.md](../typescript/code-style.md). Covers the UI layer (React / JSX / CSS / HTML). Deep dive: skill `frontend-patterns`.
 
 ## File Organization
 
@@ -70,3 +70,20 @@ Reach for semantic elements before generic `div` stacks.
 - Hooks: `use` prefix (`useReducedMotion`)
 - CSS classes: `kebab-case` (or utility classes)
 - Animation timelines: `camelCase` with intent (`heroRevealTl`)
+
+## React Props
+
+- Define props with a named `interface` or `type`; type callback props explicitly
+- Do not use `React.FC` — it adds nothing and hurts generics
+- Destructure props in the signature; avoid `props.` accessors inside the body
+
+```tsx
+interface UserCardProps {
+  user: User;
+  onSelect: (id: string) => void;
+}
+
+export function UserCard({ user, onSelect }: UserCardProps) {
+  return <button onClick={() => onSelect(user.id)}>{user.email}</button>;
+}
+```

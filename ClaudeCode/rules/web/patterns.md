@@ -1,6 +1,6 @@
 # Web Patterns
 
-> Extends [common/patterns.md](../common/patterns.md). Deep dive: skill `frontend-patterns`.
+> Extends [common/patterns.md](../common/patterns.md) and [typescript/patterns.md](../typescript/patterns.md). Covers React / frontend-specific patterns. Deep dive: skill `frontend-patterns`.
 
 ## Component Composition
 
@@ -47,3 +47,22 @@ Persist shareable state in the URL: filters, sort, pagination, active tab, searc
 - Visible focus styles
 - Correct ARIA roles; do not invent custom ones
 - Manage focus on route changes, modal open/close
+
+## Custom Hooks
+
+Extract behavior — not markup — into hooks. Name them `useX`; return either a primitive, a tuple, or a small object.
+
+```ts
+import { useEffect, useState } from "react";
+
+export function useDebounce<T>(value: T, delay: number): T {
+  const [debounced, setDebounced] = useState(value);
+
+  useEffect(() => {
+    const id = setTimeout(() => setDebounced(value), delay);
+    return () => clearTimeout(id);
+  }, [value, delay]);
+
+  return debounced;
+}
+```

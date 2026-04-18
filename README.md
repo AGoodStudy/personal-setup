@@ -11,7 +11,8 @@ Two complementary pieces of context — **don't duplicate content between them**
 - **Always loaded** into the session
 - Brief Do/Don't lists; no long examples
 - Cover style, conventions, defaults that should apply everywhere
-- Each language rule extends `common/`
+- Layered: `common/` → language (`python/`, `typescript/`) → stack (`web/` extends `typescript/`)
+- Each layer has four files: `code-style.md`, `patterns.md`, `security.md`, `testing.md`
 
 ### Skills (`ClaudeCode/skills/`)
 
@@ -84,14 +85,24 @@ ln -sfn "$PWD/Cursor/skills/docker-patterns"   ~/.cursor/skills/docker-patterns
 
 Rules frontmatter mapping:
 
-| File                         | `alwaysApply` | `globs`                                   |
-| ---------------------------- | ------------- | ----------------------------------------- |
-| `common-code-style.mdc`      | `true`        | —                                         |
-| `common-patterns.mdc`        | `true`        | —                                         |
-| `python-code-style.mdc`      | `false`       | `**/*.py`                                 |
-| `python-patterns.mdc`        | `false`       | `**/*.py`                                 |
-| `web-code-style.mdc`         | `false`       | `**/*.{ts,tsx,js,jsx,css,scss,html}`      |
-| `web-patterns.mdc`           | `false`       | `**/*.{ts,tsx,js,jsx}`                    |
+| File                          | `alwaysApply` | `globs`                                   |
+| ----------------------------- | ------------- | ----------------------------------------- |
+| `common-code-style.mdc`       | `true`        | —                                         |
+| `common-patterns.mdc`         | `true`        | —                                         |
+| `common-security.mdc`         | `true`        | —                                         |
+| `common-testing.mdc`          | `true`        | —                                         |
+| `python-code-style.mdc`       | `false`       | `**/*.py`                                 |
+| `python-patterns.mdc`         | `false`       | `**/*.py`                                 |
+| `python-security.mdc`         | `false`       | `**/*.py`                                 |
+| `python-testing.mdc`          | `false`       | `**/*.py`                                 |
+| `typescript-code-style.mdc`   | `false`       | `**/*.{ts,tsx,js,jsx}`                    |
+| `typescript-patterns.mdc`     | `false`       | `**/*.{ts,tsx,js,jsx}`                    |
+| `typescript-security.mdc`     | `false`       | `**/*.{ts,tsx,js,jsx}`                    |
+| `typescript-testing.mdc`      | `false`       | `**/*.{ts,tsx,js,jsx}`                    |
+| `web-code-style.mdc`          | `false`       | `**/*.{ts,tsx,js,jsx,css,scss,html}`      |
+| `web-patterns.mdc`            | `false`       | `**/*.{ts,tsx,js,jsx}`                    |
+| `web-security.mdc`            | `false`       | `**/*.{ts,tsx,js,jsx,html}`               |
+| `web-testing.mdc`             | `false`       | `**/*.{ts,tsx,js,jsx,css,scss,html}`      |
 
 ## Conventions
 
