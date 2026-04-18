@@ -1,0 +1,29 @@
+# CLAUDE.md
+
+This file provides always-on context for Claude Code. Copy it to `~/.claude/CLAUDE.md` (personal) or a project's `CLAUDE.md` (project-scoped), then adjust the imports to match the project's stack.
+
+Claude Code resolves `@path` imports recursively when loading `CLAUDE.md`, so each rule file only needs to be referenced once. Replace `/ABSOLUTE/PATH/TO/personal-setup` with the real path on your machine (or use a repo-relative path like `@./ClaudeCode/rules/...` inside a project that vendors this repo).
+
+## Always-on rules (every project)
+
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/common/code-style.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/common/patterns.md
+
+## Python projects — uncomment if the project uses Python
+
+<!--
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/python/code-style.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/python/patterns.md
+-->
+
+## Web / TypeScript projects — uncomment if the project uses React/Next.js/TS
+
+<!--
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/web/code-style.md
+@/ABSOLUTE/PATH/TO/personal-setup/ClaudeCode/rules/web/patterns.md
+-->
+
+## Project-specific instructions
+
+<!-- Add anything that only applies to this repo below, e.g. entry points,
+     package manager, deployment targets, domain glossary. -->
